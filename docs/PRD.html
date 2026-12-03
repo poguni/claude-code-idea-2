@@ -240,6 +240,10 @@ li { margin: 4px 0; }
 <td><code>docs/design/theme-1-paper.html</code>, <code>theme-2-voyage.html</code>, <code>theme-3-mallang.html</code></td>
 </tr>
 <tr>
+<td>디자인 가이드</td>
+<td><code>docs/DESIGN.md</code></td>
+</tr>
+<tr>
 <td>상태</td>
 <td>초안 (구현 착수 전 검토용)</td>
 </tr>
@@ -945,6 +949,7 @@ li { margin: 4px 0; }
 <hr>
 <h2 id="s7"><a class="anchor" href="#s7" aria-hidden="true">#</a>7. 디자인 가이드</h2>
 <p>디자인 시안 파일: <code>docs/design/theme-1-paper.html</code>, <code>theme-2-voyage.html</code>, <code>theme-3-mallang.html</code> (어느 파일에서든 세 테마로 바꿔 볼 수 있습니다)</p>
+<p>토큰 전체 값, 글자 크기, 컴포넌트별 모양, 구현 방법은 디자인 가이드 <code>docs/DESIGN.md</code>에 자세히 적었습니다. 이 장과 DESIGN.md는 같은 내용을 담아야 하며, 한쪽을 고치면 다른 쪽도 함께 고칩니다.</p>
 <h3 id="s7-1"><a class="anchor" href="#s7-1" aria-hidden="true">#</a>7.1 테마 원칙</h3>
 <ul>
 <li><strong>하나의 화면 구조, 세 가지 옷</strong>: 세 테마는 같은 화면 구조와 같은 컴포넌트를 씁니다. 테마는 색, 글꼴, 모서리, 장식만 바꿉니다.</li>
@@ -1133,7 +1138,7 @@ li { margin: 4px 0; }
 <li>모든 글자는 배경과 명도 대비 4.5:1 이상을 지킵니다. 시안의 색 조합은 이 기준으로 확인했습니다.</li>
 <li>버튼 등 누르는 영역은 최소 44 × 44px입니다.</li>
 <li>숫자(경비·날짜·시각)는 고정폭 숫자(tabular-nums)로 표시합니다.</li>
-<li>아이콘은 선 굵기 1.8px의 선 아이콘으로 통일하고, 그림 이모지는 쓰지 않습니다.</li>
+<li>아이콘은 선 아이콘으로 통일합니다. 선 굵기는 기본 1.8px이고, 화살표와 &quot;+&quot; 버튼만 2~2.2px로 씁니다. 그림 이모지는 쓰지 않습니다.</li>
 <li>종이 질감과 장식은 CSS와 SVG로 그리며 큰 이미지 파일은 쓰지 않습니다.</li>
 <li>쪽 넘김 효과는 짧게(0.3초 안팎) 하고, 사용자가 움직임 줄이기를 설정했다면 끕니다.</li>
 <li>어두운 화면 모드는 각 테마의 어두운 버전으로 다음 버전에서 검토합니다.</li>
